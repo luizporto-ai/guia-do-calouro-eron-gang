@@ -10,4 +10,5 @@ formato `- [Título](arquivo.md) — resumo curto`.
 ## Verbetes
 
 <!-- ADICIONE A LINHA DO SEU VERBETE LOGO ABAIXO DESTA LINHA -->
+- [Sala 1037](sala-1037.md): lab de informática do Ipolon II. Cuidado pra não esquecer o carregador na tomada.
 - [Cantinas: onde comer em cada campus](cantinas.md) — pastel e vitamina no Ipolon I; sábado só no Ipolon II.
